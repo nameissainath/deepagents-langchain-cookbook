@@ -1,0 +1,40 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Environment variables (NEVER commit real keys)
+.env
+.env.local
+.env.*.local
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs and caches
+*.log
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# DeepAgents local artifacts
+.deepagents/
+agent_workspace/
+
+# Per-example FilesystemBackend data dirs (generated at runtime)
+examples/**/_data/
+# Memory note: keep skill SKILL.md sources in git, but not memory writes.
+# If you want skills to be hand-edited and committed, copy them out of _data/
+# into a tracked folder.
